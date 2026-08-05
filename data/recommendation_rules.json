@@ -1,0 +1,2804 @@
+{
+  "rules": {
+    "2001": [
+      {
+        "product_id": "2042",
+        "reason": "Great for photography needs with Tensor G3, 5400mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2151",
+        "reason": "Great for photography needs with Dimensity 9200+, 4700mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2153",
+        "reason": "Great for photography needs with Snapdragon 8 Gen 3, 4800mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2002": [
+      {
+        "product_id": "2032",
+        "reason": "Great for midrange needs with Exynos 1380, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2093",
+        "reason": "Great for midrange needs with Snapdragon 7+ Gen 3, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2096",
+        "reason": "Great for midrange needs with Snapdragon 7 Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2003": [
+      {
+        "product_id": "2032",
+        "reason": "Great for performance needs with Exynos 1380, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2034",
+        "reason": "Great for performance needs with Snapdragon 8 Gen 3, 5400mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2159",
+        "reason": "Great for performance needs with Snapdragon 8 Gen 2, 5100mAh, and a 144Hz display at a competitive price."
+      }
+    ],
+    "2004": [
+      {
+        "product_id": "2133",
+        "reason": "Great for premium needs with Dimensity 9200+, 5400mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2159",
+        "reason": "Great for premium needs with Snapdragon 8 Gen 2, 5100mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2157",
+        "reason": "Great for premium needs with Dimensity 9200+, 5000mAh, and a 144Hz display at a competitive price."
+      }
+    ],
+    "2005": [
+      {
+        "product_id": "2096",
+        "reason": "Great for midrange needs with Snapdragon 7 Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2142",
+        "reason": "Great for midrange needs with Tensor G2, 4500mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2032",
+        "reason": "Great for midrange needs with Exynos 1380, 5000mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2006": [
+      {
+        "product_id": "2042",
+        "reason": "Great for midrange needs with Tensor G3, 5400mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2132",
+        "reason": "Great for midrange needs with Exynos 1480, 5000mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2096",
+        "reason": "Great for midrange needs with Snapdragon 7 Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2007": [
+      {
+        "product_id": "2008",
+        "reason": "Great for photography needs with Apple A17 Pro, 4800mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2169",
+        "reason": "Great for photography needs with Snapdragon 8 Gen 3, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2114",
+        "reason": "Great for photography needs with Snapdragon 8 Gen 3, 5000mAh, and a 144Hz display at a competitive price."
+      }
+    ],
+    "2008": [
+      {
+        "product_id": "2011",
+        "reason": "Great for flagship needs with Apple A17 Pro, 4700mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2032",
+        "reason": "Great for flagship needs with Exynos 1380, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2016",
+        "reason": "Great for flagship needs with Apple A17 Pro, 5000mAh, and a 144Hz display at a competitive price."
+      }
+    ],
+    "2009": [
+      {
+        "product_id": "2157",
+        "reason": "Great for midrange needs with Dimensity 9200+, 5000mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2168",
+        "reason": "Great for midrange needs with Snapdragon 7s Gen 2, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2093",
+        "reason": "Great for midrange needs with Snapdragon 7+ Gen 3, 5500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2010": [
+      {
+        "product_id": "2132",
+        "reason": "Great for battery needs with Exynos 1480, 5000mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2173",
+        "reason": "Great for battery needs with Dimensity 9200+, 4700mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2025",
+        "reason": "Great for battery needs with Exynos 1480, 5000mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2011": [
+      {
+        "product_id": "2014",
+        "reason": "Great for photography needs with Apple A14 Bionic, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2008",
+        "reason": "Great for photography needs with Apple A17 Pro, 4800mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2169",
+        "reason": "Great for photography needs with Snapdragon 8 Gen 3, 5000mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2012": [
+      {
+        "product_id": "2042",
+        "reason": "Great for flagship needs with Tensor G3, 5400mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2034",
+        "reason": "Great for flagship needs with Snapdragon 8 Gen 3, 5400mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2119",
+        "reason": "Great for flagship needs with Snapdragon 8 Gen 2, 5100mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2013": [
+      {
+        "product_id": "2019",
+        "reason": "Great for business needs with Exynos 1480, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2075",
+        "reason": "Great for business needs with Exynos 1480, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2014",
+        "reason": "Great for business needs with Apple A14 Bionic, 5500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2014": [
+      {
+        "product_id": "2090",
+        "reason": "Great for business needs with Snapdragon 7+ Gen 3, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2157",
+        "reason": "Great for business needs with Dimensity 9200+, 5000mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2149",
+        "reason": "Great for business needs with Tensor G2, 4800mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2015": [
+      {
+        "product_id": "2093",
+        "reason": "Great for business needs with Snapdragon 7+ Gen 3, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2051",
+        "reason": "Great for business needs with Tensor G1, 4500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2047",
+        "reason": "Great for business needs with Tensor G3, 5100mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2016": [
+      {
+        "product_id": "2048",
+        "reason": "Great for performance needs with Tensor G3, 4700mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2115",
+        "reason": "Great for performance needs with Snapdragon 8 Gen 3, 4800mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2042",
+        "reason": "Great for performance needs with Tensor G3, 5400mAh, and a 144Hz display at a competitive price."
+      }
+    ],
+    "2017": [
+      {
+        "product_id": "2114",
+        "reason": "Great for performance needs with Snapdragon 8 Gen 3, 5000mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2047",
+        "reason": "Great for performance needs with Tensor G3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2032",
+        "reason": "Great for performance needs with Exynos 1380, 5000mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2018": [
+      {
+        "product_id": "2132",
+        "reason": "Great for business needs with Exynos 1480, 5000mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2032",
+        "reason": "Great for business needs with Exynos 1380, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2047",
+        "reason": "Great for business needs with Tensor G3, 5100mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2019": [
+      {
+        "product_id": "2197",
+        "reason": "Great for battery needs with Snapdragon 7s Gen 2, 4800mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2032",
+        "reason": "Great for battery needs with Exynos 1380, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2142",
+        "reason": "Great for battery needs with Tensor G2, 4500mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2020": [
+      {
+        "product_id": "2047",
+        "reason": "Great for camera needs with Tensor G3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2042",
+        "reason": "Great for camera needs with Tensor G3, 5400mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2132",
+        "reason": "Great for camera needs with Exynos 1480, 5000mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2021": [
+      {
+        "product_id": "2153",
+        "reason": "Great for premium needs with Snapdragon 8 Gen 3, 4800mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2151",
+        "reason": "Great for premium needs with Dimensity 9200+, 4700mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2048",
+        "reason": "Great for premium needs with Tensor G3, 4700mAh, and a 144Hz display at a competitive price."
+      }
+    ],
+    "2022": [
+      {
+        "product_id": "2146",
+        "reason": "Great for battery needs with Snapdragon 7+ Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2132",
+        "reason": "Great for battery needs with Exynos 1480, 5000mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2162",
+        "reason": "Great for battery needs with Dimensity 8200, 5500mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2023": [
+      {
+        "product_id": "2132",
+        "reason": "Great for camera needs with Exynos 1480, 5000mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2142",
+        "reason": "Great for camera needs with Tensor G2, 4500mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2025",
+        "reason": "Great for camera needs with Exynos 1480, 5000mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2024": [
+      {
+        "product_id": "2185",
+        "reason": "Great for performance needs with Snapdragon 8 Gen 2, 5100mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2047",
+        "reason": "Great for performance needs with Tensor G3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2151",
+        "reason": "Great for performance needs with Dimensity 9200+, 4700mAh, and a 144Hz display at a competitive price."
+      }
+    ],
+    "2025": [
+      {
+        "product_id": "2149",
+        "reason": "Great for business needs with Tensor G2, 4800mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2093",
+        "reason": "Great for business needs with Snapdragon 7+ Gen 3, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2146",
+        "reason": "Great for business needs with Snapdragon 7+ Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2026": [
+      {
+        "product_id": "2132",
+        "reason": "Great for camera needs with Exynos 1480, 5000mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2173",
+        "reason": "Great for camera needs with Dimensity 9200+, 4700mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2197",
+        "reason": "Great for camera needs with Snapdragon 7s Gen 2, 4800mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2027": [
+      {
+        "product_id": "2042",
+        "reason": "Great for business needs with Tensor G3, 5400mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2051",
+        "reason": "Great for business needs with Tensor G1, 4500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2142",
+        "reason": "Great for business needs with Tensor G2, 4500mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2028": [
+      {
+        "product_id": "2032",
+        "reason": "Great for camera needs with Exynos 1380, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2090",
+        "reason": "Great for camera needs with Snapdragon 7+ Gen 3, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2019",
+        "reason": "Great for camera needs with Exynos 1480, 5500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2029": [
+      {
+        "product_id": "2093",
+        "reason": "Great for battery needs with Snapdragon 7+ Gen 3, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2075",
+        "reason": "Great for battery needs with Exynos 1480, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2142",
+        "reason": "Great for battery needs with Tensor G2, 4500mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2030": [
+      {
+        "product_id": "2047",
+        "reason": "Great for business needs with Tensor G3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2032",
+        "reason": "Great for business needs with Exynos 1380, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2096",
+        "reason": "Great for business needs with Snapdragon 7 Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2031": [
+      {
+        "product_id": "2042",
+        "reason": "Great for camera needs with Tensor G3, 5400mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2075",
+        "reason": "Great for camera needs with Exynos 1480, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2197",
+        "reason": "Great for camera needs with Snapdragon 7s Gen 2, 4800mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2032": [
+      {
+        "product_id": "2093",
+        "reason": "Great for business needs with Snapdragon 7+ Gen 3, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2051",
+        "reason": "Great for business needs with Tensor G1, 4500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2014",
+        "reason": "Great for business needs with Apple A14 Bionic, 5500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2033": [
+      {
+        "product_id": "2162",
+        "reason": "Great for camera needs with Dimensity 8200, 5500mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2019",
+        "reason": "Great for camera needs with Exynos 1480, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2032",
+        "reason": "Great for camera needs with Exynos 1380, 5000mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2034": [
+      {
+        "product_id": "2008",
+        "reason": "Great for photography needs with Apple A17 Pro, 4800mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2047",
+        "reason": "Great for photography needs with Tensor G3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2185",
+        "reason": "Great for photography needs with Snapdragon 8 Gen 2, 5100mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2035": [
+      {
+        "product_id": "2119",
+        "reason": "Great for flagship needs with Snapdragon 8 Gen 2, 5100mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2011",
+        "reason": "Great for flagship needs with Apple A17 Pro, 4700mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2157",
+        "reason": "Great for flagship needs with Dimensity 9200+, 5000mAh, and a 144Hz display at a competitive price."
+      }
+    ],
+    "2036": [
+      {
+        "product_id": "2075",
+        "reason": "Great for midrange needs with Exynos 1480, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2090",
+        "reason": "Great for midrange needs with Snapdragon 7+ Gen 3, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2051",
+        "reason": "Great for midrange needs with Tensor G1, 4500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2037": [
+      {
+        "product_id": "2042",
+        "reason": "Great for battery needs with Tensor G3, 5400mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2051",
+        "reason": "Great for battery needs with Tensor G1, 4500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2014",
+        "reason": "Great for battery needs with Apple A14 Bionic, 5500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2038": [
+      {
+        "product_id": "2157",
+        "reason": "Great for midrange needs with Dimensity 9200+, 5000mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2014",
+        "reason": "Great for midrange needs with Apple A14 Bionic, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2032",
+        "reason": "Great for midrange needs with Exynos 1380, 5000mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2039": [
+      {
+        "product_id": "2019",
+        "reason": "Great for battery needs with Exynos 1480, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2132",
+        "reason": "Great for battery needs with Exynos 1480, 5000mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2168",
+        "reason": "Great for battery needs with Snapdragon 7s Gen 2, 5500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2040": [
+      {
+        "product_id": "2111",
+        "reason": "Great for student needs with Dimensity 8300 Ultra, 4800mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2076",
+        "reason": "Great for student needs with Snapdragon 7 Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2146",
+        "reason": "Great for student needs with Snapdragon 7+ Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2041": [
+      {
+        "product_id": "2157",
+        "reason": "Great for midrange needs with Dimensity 9200+, 5000mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2197",
+        "reason": "Great for midrange needs with Snapdragon 7s Gen 2, 4800mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2014",
+        "reason": "Great for midrange needs with Apple A14 Bionic, 5500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2042": [
+      {
+        "product_id": "2142",
+        "reason": "Great for camera needs with Tensor G2, 4500mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2162",
+        "reason": "Great for camera needs with Dimensity 8200, 5500mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2197",
+        "reason": "Great for camera needs with Snapdragon 7s Gen 2, 4800mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2043": [
+      {
+        "product_id": "2019",
+        "reason": "Great for camera needs with Exynos 1480, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2149",
+        "reason": "Great for camera needs with Tensor G2, 4800mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2042",
+        "reason": "Great for camera needs with Tensor G3, 5400mAh, and a 144Hz display at a competitive price."
+      }
+    ],
+    "2044": [
+      {
+        "product_id": "2093",
+        "reason": "Great for business needs with Snapdragon 7+ Gen 3, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2146",
+        "reason": "Great for business needs with Snapdragon 7+ Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2149",
+        "reason": "Great for business needs with Tensor G2, 4800mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2045": [
+      {
+        "product_id": "2014",
+        "reason": "Great for photography needs with Apple A14 Bionic, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2157",
+        "reason": "Great for photography needs with Dimensity 9200+, 5000mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2151",
+        "reason": "Great for photography needs with Dimensity 9200+, 4700mAh, and a 144Hz display at a competitive price."
+      }
+    ],
+    "2046": [
+      {
+        "product_id": "2146",
+        "reason": "Great for midrange needs with Snapdragon 7+ Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2132",
+        "reason": "Great for midrange needs with Exynos 1480, 5000mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2042",
+        "reason": "Great for midrange needs with Tensor G3, 5400mAh, and a 144Hz display at a competitive price."
+      }
+    ],
+    "2047": [
+      {
+        "product_id": "2142",
+        "reason": "Great for midrange needs with Tensor G2, 4500mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2019",
+        "reason": "Great for midrange needs with Exynos 1480, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2032",
+        "reason": "Great for midrange needs with Exynos 1380, 5000mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2048": [
+      {
+        "product_id": "2014",
+        "reason": "Great for flagship needs with Apple A14 Bionic, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2042",
+        "reason": "Great for flagship needs with Tensor G3, 5400mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2185",
+        "reason": "Great for flagship needs with Snapdragon 8 Gen 2, 5100mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2049": [
+      {
+        "product_id": "2096",
+        "reason": "Great for camera needs with Snapdragon 7 Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2051",
+        "reason": "Great for camera needs with Tensor G1, 4500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2157",
+        "reason": "Great for camera needs with Dimensity 9200+, 5000mAh, and a 144Hz display at a competitive price."
+      }
+    ],
+    "2050": [
+      {
+        "product_id": "2133",
+        "reason": "Great for performance needs with Dimensity 9200+, 5400mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2011",
+        "reason": "Great for performance needs with Apple A17 Pro, 4700mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2047",
+        "reason": "Great for performance needs with Tensor G3, 5100mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2051": [
+      {
+        "product_id": "2185",
+        "reason": "Great for midrange needs with Snapdragon 8 Gen 2, 5100mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2168",
+        "reason": "Great for midrange needs with Snapdragon 7s Gen 2, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2032",
+        "reason": "Great for midrange needs with Exynos 1380, 5000mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2052": [
+      {
+        "product_id": "2042",
+        "reason": "Great for business needs with Tensor G3, 5400mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2019",
+        "reason": "Great for business needs with Exynos 1480, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2197",
+        "reason": "Great for business needs with Snapdragon 7s Gen 2, 4800mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2053": [
+      {
+        "product_id": "2096",
+        "reason": "Great for camera needs with Snapdragon 7 Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2051",
+        "reason": "Great for camera needs with Tensor G1, 4500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2025",
+        "reason": "Great for camera needs with Exynos 1480, 5000mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2054": [
+      {
+        "product_id": "2132",
+        "reason": "Great for business needs with Exynos 1480, 5000mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2093",
+        "reason": "Great for business needs with Snapdragon 7+ Gen 3, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2051",
+        "reason": "Great for business needs with Tensor G1, 4500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2055": [
+      {
+        "product_id": "2168",
+        "reason": "Great for midrange needs with Snapdragon 7s Gen 2, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2051",
+        "reason": "Great for midrange needs with Tensor G1, 4500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2162",
+        "reason": "Great for midrange needs with Dimensity 8200, 5500mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2056": [
+      {
+        "product_id": "2164",
+        "reason": "Great for student needs with Exynos 1480, 5500mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2163",
+        "reason": "Great for student needs with Dimensity 8200, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2111",
+        "reason": "Great for student needs with Dimensity 8300 Ultra, 4800mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2057": [
+      {
+        "product_id": "2042",
+        "reason": "Great for business needs with Tensor G3, 5400mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2093",
+        "reason": "Great for business needs with Snapdragon 7+ Gen 3, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2019",
+        "reason": "Great for business needs with Exynos 1480, 5500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2058": [
+      {
+        "product_id": "2159",
+        "reason": "Great for flagship needs with Snapdragon 8 Gen 2, 5100mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2119",
+        "reason": "Great for flagship needs with Snapdragon 8 Gen 2, 5100mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2173",
+        "reason": "Great for flagship needs with Dimensity 9200+, 4700mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2059": [
+      {
+        "product_id": "2096",
+        "reason": "Great for camera needs with Snapdragon 7 Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2090",
+        "reason": "Great for camera needs with Snapdragon 7+ Gen 3, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2168",
+        "reason": "Great for camera needs with Snapdragon 7s Gen 2, 5500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2060": [
+      {
+        "product_id": "2173",
+        "reason": "Great for camera needs with Dimensity 9200+, 4700mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2197",
+        "reason": "Great for camera needs with Snapdragon 7s Gen 2, 4800mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2032",
+        "reason": "Great for camera needs with Exynos 1380, 5000mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2061": [
+      {
+        "product_id": "2157",
+        "reason": "Great for flagship needs with Dimensity 9200+, 5000mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2185",
+        "reason": "Great for flagship needs with Snapdragon 8 Gen 2, 5100mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2011",
+        "reason": "Great for flagship needs with Apple A17 Pro, 4700mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2062": [
+      {
+        "product_id": "2025",
+        "reason": "Great for camera needs with Exynos 1480, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2132",
+        "reason": "Great for camera needs with Exynos 1480, 5000mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2096",
+        "reason": "Great for camera needs with Snapdragon 7 Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2063": [
+      {
+        "product_id": "2096",
+        "reason": "Great for camera needs with Snapdragon 7 Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2032",
+        "reason": "Great for camera needs with Exynos 1380, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2025",
+        "reason": "Great for camera needs with Exynos 1480, 5000mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2064": [
+      {
+        "product_id": "2146",
+        "reason": "Great for business needs with Snapdragon 7+ Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2032",
+        "reason": "Great for business needs with Exynos 1380, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2047",
+        "reason": "Great for business needs with Tensor G3, 5100mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2065": [
+      {
+        "product_id": "2025",
+        "reason": "Great for student needs with Exynos 1480, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2146",
+        "reason": "Great for student needs with Snapdragon 7+ Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2093",
+        "reason": "Great for student needs with Snapdragon 7+ Gen 3, 5500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2066": [
+      {
+        "product_id": "2132",
+        "reason": "Great for battery needs with Exynos 1480, 5000mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2080",
+        "reason": "Great for battery needs with Dimensity 8200, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2162",
+        "reason": "Great for battery needs with Dimensity 8200, 5500mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2067": [
+      {
+        "product_id": "2149",
+        "reason": "Great for camera needs with Tensor G2, 4800mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2168",
+        "reason": "Great for camera needs with Snapdragon 7s Gen 2, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2032",
+        "reason": "Great for camera needs with Exynos 1380, 5000mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2068": [
+      {
+        "product_id": "2014",
+        "reason": "Great for camera needs with Apple A14 Bionic, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2075",
+        "reason": "Great for camera needs with Exynos 1480, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2047",
+        "reason": "Great for camera needs with Tensor G3, 5100mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2069": [
+      {
+        "product_id": "2132",
+        "reason": "Great for camera needs with Exynos 1480, 5000mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2173",
+        "reason": "Great for camera needs with Dimensity 9200+, 4700mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2142",
+        "reason": "Great for camera needs with Tensor G2, 4500mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2070": [
+      {
+        "product_id": "2197",
+        "reason": "Great for battery needs with Snapdragon 7s Gen 2, 4800mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2025",
+        "reason": "Great for battery needs with Exynos 1480, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2132",
+        "reason": "Great for battery needs with Exynos 1480, 5000mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2071": [
+      {
+        "product_id": "2168",
+        "reason": "Great for camera needs with Snapdragon 7s Gen 2, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2051",
+        "reason": "Great for camera needs with Tensor G1, 4500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2197",
+        "reason": "Great for camera needs with Snapdragon 7s Gen 2, 4800mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2072": [
+      {
+        "product_id": "2051",
+        "reason": "Great for student needs with Tensor G1, 4500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2146",
+        "reason": "Great for student needs with Snapdragon 7+ Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2025",
+        "reason": "Great for student needs with Exynos 1480, 5000mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2073": [
+      {
+        "product_id": "2149",
+        "reason": "Great for budget needs with Tensor G2, 4800mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2091",
+        "reason": "Great for budget needs with Tensor G2, 4500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2076",
+        "reason": "Great for budget needs with Snapdragon 7 Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2074": [
+      {
+        "product_id": "2197",
+        "reason": "Great for camera needs with Snapdragon 7s Gen 2, 4800mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2146",
+        "reason": "Great for camera needs with Snapdragon 7+ Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2090",
+        "reason": "Great for camera needs with Snapdragon 7+ Gen 3, 5000mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2075": [
+      {
+        "product_id": "2090",
+        "reason": "Great for business needs with Snapdragon 7+ Gen 3, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2162",
+        "reason": "Great for business needs with Dimensity 8200, 5500mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2173",
+        "reason": "Great for business needs with Dimensity 9200+, 4700mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2076": [
+      {
+        "product_id": "2096",
+        "reason": "Great for business needs with Snapdragon 7 Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2132",
+        "reason": "Great for business needs with Exynos 1480, 5000mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2093",
+        "reason": "Great for business needs with Snapdragon 7+ Gen 3, 5500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2077": [
+      {
+        "product_id": "2146",
+        "reason": "Great for student needs with Snapdragon 7+ Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2051",
+        "reason": "Great for student needs with Tensor G1, 4500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2090",
+        "reason": "Great for student needs with Snapdragon 7+ Gen 3, 5000mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2078": [
+      {
+        "product_id": "2047",
+        "reason": "Great for battery needs with Tensor G3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2197",
+        "reason": "Great for battery needs with Snapdragon 7s Gen 2, 4800mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2019",
+        "reason": "Great for battery needs with Exynos 1480, 5500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2079": [
+      {
+        "product_id": "2051",
+        "reason": "Great for battery needs with Tensor G1, 4500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2025",
+        "reason": "Great for battery needs with Exynos 1480, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2090",
+        "reason": "Great for battery needs with Snapdragon 7+ Gen 3, 5000mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2080": [
+      {
+        "product_id": "2025",
+        "reason": "Great for budget needs with Exynos 1480, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2093",
+        "reason": "Great for budget needs with Snapdragon 7+ Gen 3, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2075",
+        "reason": "Great for budget needs with Exynos 1480, 5000mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2081": [
+      {
+        "product_id": "2132",
+        "reason": "Great for midrange needs with Exynos 1480, 5000mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2051",
+        "reason": "Great for midrange needs with Tensor G1, 4500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2168",
+        "reason": "Great for midrange needs with Snapdragon 7s Gen 2, 5500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2082": [
+      {
+        "product_id": "2165",
+        "reason": "Great for budget needs with Dimensity 8200, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2076",
+        "reason": "Great for budget needs with Snapdragon 7 Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2132",
+        "reason": "Great for budget needs with Exynos 1480, 5000mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2083": [
+      {
+        "product_id": "2051",
+        "reason": "Great for midrange needs with Tensor G1, 4500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2014",
+        "reason": "Great for midrange needs with Apple A14 Bionic, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2025",
+        "reason": "Great for midrange needs with Exynos 1480, 5000mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2084": [
+      {
+        "product_id": "2162",
+        "reason": "Great for budget needs with Dimensity 8200, 5500mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2096",
+        "reason": "Great for budget needs with Snapdragon 7 Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2111",
+        "reason": "Great for budget needs with Dimensity 8300 Ultra, 4800mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2085": [
+      {
+        "product_id": "2165",
+        "reason": "Great for battery needs with Dimensity 8200, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2051",
+        "reason": "Great for battery needs with Tensor G1, 4500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2091",
+        "reason": "Great for battery needs with Tensor G2, 4500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2086": [
+      {
+        "product_id": "2093",
+        "reason": "Great for battery needs with Snapdragon 7+ Gen 3, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2025",
+        "reason": "Great for battery needs with Exynos 1480, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2168",
+        "reason": "Great for battery needs with Snapdragon 7s Gen 2, 5500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2087": [
+      {
+        "product_id": "2096",
+        "reason": "Great for budget needs with Snapdragon 7 Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2186",
+        "reason": "Great for budget needs with Dimensity 8200, 4500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2080",
+        "reason": "Great for budget needs with Dimensity 8200, 5500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2088": [
+      {
+        "product_id": "2173",
+        "reason": "Great for camera needs with Dimensity 9200+, 4700mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2197",
+        "reason": "Great for camera needs with Snapdragon 7s Gen 2, 4800mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2042",
+        "reason": "Great for camera needs with Tensor G3, 5400mAh, and a 144Hz display at a competitive price."
+      }
+    ],
+    "2089": [
+      {
+        "product_id": "2119",
+        "reason": "Great for premium needs with Snapdragon 8 Gen 2, 5100mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2133",
+        "reason": "Great for premium needs with Dimensity 9200+, 5400mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2011",
+        "reason": "Great for premium needs with Apple A17 Pro, 4700mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2090": [
+      {
+        "product_id": "2164",
+        "reason": "Great for student needs with Exynos 1480, 5500mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2111",
+        "reason": "Great for student needs with Dimensity 8300 Ultra, 4800mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2149",
+        "reason": "Great for student needs with Tensor G2, 4800mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2091": [
+      {
+        "product_id": "2146",
+        "reason": "Great for battery needs with Snapdragon 7+ Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2111",
+        "reason": "Great for battery needs with Dimensity 8300 Ultra, 4800mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2164",
+        "reason": "Great for battery needs with Exynos 1480, 5500mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2092": [
+      {
+        "product_id": "2149",
+        "reason": "Great for camera needs with Tensor G2, 4800mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2042",
+        "reason": "Great for camera needs with Tensor G3, 5400mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2075",
+        "reason": "Great for camera needs with Exynos 1480, 5000mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2093": [
+      {
+        "product_id": "2014",
+        "reason": "Great for camera needs with Apple A14 Bionic, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2162",
+        "reason": "Great for camera needs with Dimensity 8200, 5500mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2090",
+        "reason": "Great for camera needs with Snapdragon 7+ Gen 3, 5000mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2094": [
+      {
+        "product_id": "2197",
+        "reason": "Great for student needs with Snapdragon 7s Gen 2, 4800mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2093",
+        "reason": "Great for student needs with Snapdragon 7+ Gen 3, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2091",
+        "reason": "Great for student needs with Tensor G2, 4500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2095": [
+      {
+        "product_id": "2051",
+        "reason": "Great for business needs with Tensor G1, 4500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2090",
+        "reason": "Great for business needs with Snapdragon 7+ Gen 3, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2197",
+        "reason": "Great for business needs with Snapdragon 7s Gen 2, 4800mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2096": [
+      {
+        "product_id": "2185",
+        "reason": "Great for battery needs with Snapdragon 8 Gen 2, 5100mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2197",
+        "reason": "Great for battery needs with Snapdragon 7s Gen 2, 4800mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2090",
+        "reason": "Great for battery needs with Snapdragon 7+ Gen 3, 5000mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2097": [
+      {
+        "product_id": "2142",
+        "reason": "Great for business needs with Tensor G2, 4500mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2162",
+        "reason": "Great for business needs with Dimensity 8200, 5500mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2019",
+        "reason": "Great for business needs with Exynos 1480, 5500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2098": [
+      {
+        "product_id": "2142",
+        "reason": "Great for business needs with Tensor G2, 4500mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2157",
+        "reason": "Great for business needs with Dimensity 9200+, 5000mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2093",
+        "reason": "Great for business needs with Snapdragon 7+ Gen 3, 5500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2099": [
+      {
+        "product_id": "2132",
+        "reason": "Great for budget needs with Exynos 1480, 5000mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2075",
+        "reason": "Great for budget needs with Exynos 1480, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2111",
+        "reason": "Great for budget needs with Dimensity 8300 Ultra, 4800mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2100": [
+      {
+        "product_id": "2032",
+        "reason": "Great for camera needs with Exynos 1380, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2047",
+        "reason": "Great for camera needs with Tensor G3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2149",
+        "reason": "Great for camera needs with Tensor G2, 4800mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2101": [
+      {
+        "product_id": "2149",
+        "reason": "Great for midrange needs with Tensor G2, 4800mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2168",
+        "reason": "Great for midrange needs with Snapdragon 7s Gen 2, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2096",
+        "reason": "Great for midrange needs with Snapdragon 7 Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2102": [
+      {
+        "product_id": "2075",
+        "reason": "Great for business needs with Exynos 1480, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2157",
+        "reason": "Great for business needs with Dimensity 9200+, 5000mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2142",
+        "reason": "Great for business needs with Tensor G2, 4500mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2103": [
+      {
+        "product_id": "2075",
+        "reason": "Great for business needs with Exynos 1480, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2168",
+        "reason": "Great for business needs with Snapdragon 7s Gen 2, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2090",
+        "reason": "Great for business needs with Snapdragon 7+ Gen 3, 5000mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2104": [
+      {
+        "product_id": "2142",
+        "reason": "Great for camera needs with Tensor G2, 4500mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2132",
+        "reason": "Great for camera needs with Exynos 1480, 5000mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2146",
+        "reason": "Great for camera needs with Snapdragon 7+ Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2105": [
+      {
+        "product_id": "2051",
+        "reason": "Great for midrange needs with Tensor G1, 4500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2047",
+        "reason": "Great for midrange needs with Tensor G3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2093",
+        "reason": "Great for midrange needs with Snapdragon 7+ Gen 3, 5500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2106": [
+      {
+        "product_id": "2132",
+        "reason": "Great for budget needs with Exynos 1480, 5000mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2164",
+        "reason": "Great for budget needs with Exynos 1480, 5500mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2149",
+        "reason": "Great for budget needs with Tensor G2, 4800mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2107": [
+      {
+        "product_id": "2090",
+        "reason": "Great for budget needs with Snapdragon 7+ Gen 3, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2075",
+        "reason": "Great for budget needs with Exynos 1480, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2165",
+        "reason": "Great for budget needs with Dimensity 8200, 5500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2108": [
+      {
+        "product_id": "2091",
+        "reason": "Great for student needs with Tensor G2, 4500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2146",
+        "reason": "Great for student needs with Snapdragon 7+ Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2090",
+        "reason": "Great for student needs with Snapdragon 7+ Gen 3, 5000mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2109": [
+      {
+        "product_id": "2197",
+        "reason": "Great for battery needs with Snapdragon 7s Gen 2, 4800mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2142",
+        "reason": "Great for battery needs with Tensor G2, 4500mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2090",
+        "reason": "Great for battery needs with Snapdragon 7+ Gen 3, 5000mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2110": [
+      {
+        "product_id": "2090",
+        "reason": "Great for battery needs with Snapdragon 7+ Gen 3, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2142",
+        "reason": "Great for battery needs with Tensor G2, 4500mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2146",
+        "reason": "Great for battery needs with Snapdragon 7+ Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2111": [
+      {
+        "product_id": "2197",
+        "reason": "Great for battery needs with Snapdragon 7s Gen 2, 4800mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2051",
+        "reason": "Great for battery needs with Tensor G1, 4500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2165",
+        "reason": "Great for battery needs with Dimensity 8200, 5500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2112": [
+      {
+        "product_id": "2157",
+        "reason": "Great for business needs with Dimensity 9200+, 5000mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2142",
+        "reason": "Great for business needs with Tensor G2, 4500mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2197",
+        "reason": "Great for business needs with Snapdragon 7s Gen 2, 4800mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2113": [
+      {
+        "product_id": "2133",
+        "reason": "Great for performance needs with Dimensity 9200+, 5400mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2032",
+        "reason": "Great for performance needs with Exynos 1380, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2011",
+        "reason": "Great for performance needs with Apple A17 Pro, 4700mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2114": [
+      {
+        "product_id": "2016",
+        "reason": "Great for premium needs with Apple A17 Pro, 5000mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2042",
+        "reason": "Great for premium needs with Tensor G3, 5400mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2169",
+        "reason": "Great for premium needs with Snapdragon 8 Gen 3, 5000mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2115": [
+      {
+        "product_id": "2173",
+        "reason": "Great for photography needs with Dimensity 9200+, 4700mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2047",
+        "reason": "Great for photography needs with Tensor G3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2114",
+        "reason": "Great for photography needs with Snapdragon 8 Gen 3, 5000mAh, and a 144Hz display at a competitive price."
+      }
+    ],
+    "2116": [
+      {
+        "product_id": "2157",
+        "reason": "Great for photography needs with Dimensity 9200+, 5000mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2032",
+        "reason": "Great for photography needs with Exynos 1380, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2173",
+        "reason": "Great for photography needs with Dimensity 9200+, 4700mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2117": [
+      {
+        "product_id": "2090",
+        "reason": "Great for budget needs with Snapdragon 7+ Gen 3, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2163",
+        "reason": "Great for budget needs with Dimensity 8200, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2093",
+        "reason": "Great for budget needs with Snapdragon 7+ Gen 3, 5500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2118": [
+      {
+        "product_id": "2159",
+        "reason": "Great for premium needs with Snapdragon 8 Gen 2, 5100mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2114",
+        "reason": "Great for premium needs with Snapdragon 8 Gen 3, 5000mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2032",
+        "reason": "Great for premium needs with Exynos 1380, 5000mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2119": [
+      {
+        "product_id": "2153",
+        "reason": "Great for premium needs with Snapdragon 8 Gen 3, 4800mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2169",
+        "reason": "Great for premium needs with Snapdragon 8 Gen 3, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2185",
+        "reason": "Great for premium needs with Snapdragon 8 Gen 2, 5100mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2120": [
+      {
+        "product_id": "2185",
+        "reason": "Great for flagship needs with Snapdragon 8 Gen 2, 5100mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2011",
+        "reason": "Great for flagship needs with Apple A17 Pro, 4700mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2016",
+        "reason": "Great for flagship needs with Apple A17 Pro, 5000mAh, and a 144Hz display at a competitive price."
+      }
+    ],
+    "2121": [
+      {
+        "product_id": "2093",
+        "reason": "Great for budget needs with Snapdragon 7+ Gen 3, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2149",
+        "reason": "Great for budget needs with Tensor G2, 4800mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2132",
+        "reason": "Great for budget needs with Exynos 1480, 5000mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2122": [
+      {
+        "product_id": "2153",
+        "reason": "Great for premium needs with Snapdragon 8 Gen 3, 4800mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2008",
+        "reason": "Great for premium needs with Apple A17 Pro, 4800mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2133",
+        "reason": "Great for premium needs with Dimensity 9200+, 5400mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2123": [
+      {
+        "product_id": "2042",
+        "reason": "Great for flagship needs with Tensor G3, 5400mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2157",
+        "reason": "Great for flagship needs with Dimensity 9200+, 5000mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2016",
+        "reason": "Great for flagship needs with Apple A17 Pro, 5000mAh, and a 144Hz display at a competitive price."
+      }
+    ],
+    "2124": [
+      {
+        "product_id": "2096",
+        "reason": "Great for battery needs with Snapdragon 7 Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2051",
+        "reason": "Great for battery needs with Tensor G1, 4500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2093",
+        "reason": "Great for battery needs with Snapdragon 7+ Gen 3, 5500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2125": [
+      {
+        "product_id": "2162",
+        "reason": "Great for student needs with Dimensity 8200, 5500mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2096",
+        "reason": "Great for student needs with Snapdragon 7 Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2080",
+        "reason": "Great for student needs with Dimensity 8200, 5500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2126": [
+      {
+        "product_id": "2075",
+        "reason": "Great for budget needs with Exynos 1480, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2093",
+        "reason": "Great for budget needs with Snapdragon 7+ Gen 3, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2164",
+        "reason": "Great for budget needs with Exynos 1480, 5500mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2127": [
+      {
+        "product_id": "2096",
+        "reason": "Great for battery needs with Snapdragon 7 Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2146",
+        "reason": "Great for battery needs with Snapdragon 7+ Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2197",
+        "reason": "Great for battery needs with Snapdragon 7s Gen 2, 4800mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2128": [
+      {
+        "product_id": "2111",
+        "reason": "Great for battery needs with Dimensity 8300 Ultra, 4800mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2165",
+        "reason": "Great for battery needs with Dimensity 8200, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2076",
+        "reason": "Great for battery needs with Snapdragon 7 Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2129": [
+      {
+        "product_id": "2014",
+        "reason": "Great for business needs with Apple A14 Bionic, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2051",
+        "reason": "Great for business needs with Tensor G1, 4500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2149",
+        "reason": "Great for business needs with Tensor G2, 4800mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2130": [
+      {
+        "product_id": "2164",
+        "reason": "Great for budget needs with Exynos 1480, 5500mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2132",
+        "reason": "Great for budget needs with Exynos 1480, 5000mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2111",
+        "reason": "Great for budget needs with Dimensity 8300 Ultra, 4800mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2131": [
+      {
+        "product_id": "2132",
+        "reason": "Great for student needs with Exynos 1480, 5000mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2090",
+        "reason": "Great for student needs with Snapdragon 7+ Gen 3, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2163",
+        "reason": "Great for student needs with Dimensity 8200, 5500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2132": [
+      {
+        "product_id": "2093",
+        "reason": "Great for midrange needs with Snapdragon 7+ Gen 3, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2149",
+        "reason": "Great for midrange needs with Tensor G2, 4800mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2146",
+        "reason": "Great for midrange needs with Snapdragon 7+ Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2133": [
+      {
+        "product_id": "2167",
+        "reason": "Great for flagship needs with Dimensity 9200+, 5100mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2011",
+        "reason": "Great for flagship needs with Apple A17 Pro, 4700mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2047",
+        "reason": "Great for flagship needs with Tensor G3, 5100mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2134": [
+      {
+        "product_id": "2016",
+        "reason": "Great for photography needs with Apple A17 Pro, 5000mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2042",
+        "reason": "Great for photography needs with Tensor G3, 5400mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2011",
+        "reason": "Great for photography needs with Apple A17 Pro, 4700mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2135": [
+      {
+        "product_id": "2075",
+        "reason": "Great for business needs with Exynos 1480, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2047",
+        "reason": "Great for business needs with Tensor G3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2146",
+        "reason": "Great for business needs with Snapdragon 7+ Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2136": [
+      {
+        "product_id": "2093",
+        "reason": "Great for business needs with Snapdragon 7+ Gen 3, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2014",
+        "reason": "Great for business needs with Apple A14 Bionic, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2075",
+        "reason": "Great for business needs with Exynos 1480, 5000mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2137": [
+      {
+        "product_id": "2146",
+        "reason": "Great for student needs with Snapdragon 7+ Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2197",
+        "reason": "Great for student needs with Snapdragon 7s Gen 2, 4800mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2093",
+        "reason": "Great for student needs with Snapdragon 7+ Gen 3, 5500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2138": [
+      {
+        "product_id": "2132",
+        "reason": "Great for camera needs with Exynos 1480, 5000mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2168",
+        "reason": "Great for camera needs with Snapdragon 7s Gen 2, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2142",
+        "reason": "Great for camera needs with Tensor G2, 4500mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2139": [
+      {
+        "product_id": "2042",
+        "reason": "Great for battery needs with Tensor G3, 5400mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2075",
+        "reason": "Great for battery needs with Exynos 1480, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2168",
+        "reason": "Great for battery needs with Snapdragon 7s Gen 2, 5500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2140": [
+      {
+        "product_id": "2090",
+        "reason": "Great for camera needs with Snapdragon 7+ Gen 3, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2096",
+        "reason": "Great for camera needs with Snapdragon 7 Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2168",
+        "reason": "Great for camera needs with Snapdragon 7s Gen 2, 5500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2141": [
+      {
+        "product_id": "2090",
+        "reason": "Great for midrange needs with Snapdragon 7+ Gen 3, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2042",
+        "reason": "Great for midrange needs with Tensor G3, 5400mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2014",
+        "reason": "Great for midrange needs with Apple A14 Bionic, 5500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2142": [
+      {
+        "product_id": "2019",
+        "reason": "Great for camera needs with Exynos 1480, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2014",
+        "reason": "Great for camera needs with Apple A14 Bionic, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2149",
+        "reason": "Great for camera needs with Tensor G2, 4800mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2143": [
+      {
+        "product_id": "2146",
+        "reason": "Great for battery needs with Snapdragon 7+ Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2149",
+        "reason": "Great for battery needs with Tensor G2, 4800mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2165",
+        "reason": "Great for battery needs with Dimensity 8200, 5500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2144": [
+      {
+        "product_id": "2042",
+        "reason": "Great for battery needs with Tensor G3, 5400mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2149",
+        "reason": "Great for battery needs with Tensor G2, 4800mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2093",
+        "reason": "Great for battery needs with Snapdragon 7+ Gen 3, 5500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2145": [
+      {
+        "product_id": "2096",
+        "reason": "Great for battery needs with Snapdragon 7 Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2197",
+        "reason": "Great for battery needs with Snapdragon 7s Gen 2, 4800mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2047",
+        "reason": "Great for battery needs with Tensor G3, 5100mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2146": [
+      {
+        "product_id": "2185",
+        "reason": "Great for midrange needs with Snapdragon 8 Gen 2, 5100mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2019",
+        "reason": "Great for midrange needs with Exynos 1480, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2173",
+        "reason": "Great for midrange needs with Dimensity 9200+, 4700mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2147": [
+      {
+        "product_id": "2042",
+        "reason": "Great for midrange needs with Tensor G3, 5400mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2197",
+        "reason": "Great for midrange needs with Snapdragon 7s Gen 2, 4800mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2019",
+        "reason": "Great for midrange needs with Exynos 1480, 5500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2148": [
+      {
+        "product_id": "2153",
+        "reason": "Great for performance needs with Snapdragon 8 Gen 3, 4800mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2008",
+        "reason": "Great for performance needs with Apple A17 Pro, 4800mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2169",
+        "reason": "Great for performance needs with Snapdragon 8 Gen 3, 5000mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2149": [
+      {
+        "product_id": "2014",
+        "reason": "Great for midrange needs with Apple A14 Bionic, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2185",
+        "reason": "Great for midrange needs with Snapdragon 8 Gen 2, 5100mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2162",
+        "reason": "Great for midrange needs with Dimensity 8200, 5500mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2150": [
+      {
+        "product_id": "2186",
+        "reason": "Great for budget needs with Dimensity 8200, 4500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2025",
+        "reason": "Great for budget needs with Exynos 1480, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2051",
+        "reason": "Great for budget needs with Tensor G1, 4500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2151": [
+      {
+        "product_id": "2114",
+        "reason": "Great for performance needs with Snapdragon 8 Gen 3, 5000mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2185",
+        "reason": "Great for performance needs with Snapdragon 8 Gen 2, 5100mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2167",
+        "reason": "Great for performance needs with Dimensity 9200+, 5100mAh, and a 144Hz display at a competitive price."
+      }
+    ],
+    "2152": [
+      {
+        "product_id": "2048",
+        "reason": "Great for flagship needs with Tensor G3, 4700mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2157",
+        "reason": "Great for flagship needs with Dimensity 9200+, 5000mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2133",
+        "reason": "Great for flagship needs with Dimensity 9200+, 5400mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2153": [
+      {
+        "product_id": "2115",
+        "reason": "Great for photography needs with Snapdragon 8 Gen 3, 4800mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2185",
+        "reason": "Great for photography needs with Snapdragon 8 Gen 2, 5100mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2169",
+        "reason": "Great for photography needs with Snapdragon 8 Gen 3, 5000mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2154": [
+      {
+        "product_id": "2016",
+        "reason": "Great for performance needs with Apple A17 Pro, 5000mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2153",
+        "reason": "Great for performance needs with Snapdragon 8 Gen 3, 4800mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2169",
+        "reason": "Great for performance needs with Snapdragon 8 Gen 3, 5000mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2155": [
+      {
+        "product_id": "2157",
+        "reason": "Great for performance needs with Dimensity 9200+, 5000mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2151",
+        "reason": "Great for performance needs with Dimensity 9200+, 4700mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2153",
+        "reason": "Great for performance needs with Snapdragon 8 Gen 3, 4800mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2156": [
+      {
+        "product_id": "2173",
+        "reason": "Great for midrange needs with Dimensity 9200+, 4700mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2075",
+        "reason": "Great for midrange needs with Exynos 1480, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2090",
+        "reason": "Great for midrange needs with Snapdragon 7+ Gen 3, 5000mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2157": [
+      {
+        "product_id": "2016",
+        "reason": "Great for flagship needs with Apple A17 Pro, 5000mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2185",
+        "reason": "Great for flagship needs with Snapdragon 8 Gen 2, 5100mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2032",
+        "reason": "Great for flagship needs with Exynos 1380, 5000mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2158": [
+      {
+        "product_id": "2132",
+        "reason": "Great for student needs with Exynos 1480, 5000mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2096",
+        "reason": "Great for student needs with Snapdragon 7 Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2162",
+        "reason": "Great for student needs with Dimensity 8200, 5500mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2159": [
+      {
+        "product_id": "2153",
+        "reason": "Great for flagship needs with Snapdragon 8 Gen 3, 4800mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2047",
+        "reason": "Great for flagship needs with Tensor G3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2173",
+        "reason": "Great for flagship needs with Dimensity 9200+, 4700mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2160": [
+      {
+        "product_id": "2014",
+        "reason": "Great for premium needs with Apple A14 Bionic, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2173",
+        "reason": "Great for premium needs with Dimensity 9200+, 4700mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2032",
+        "reason": "Great for premium needs with Exynos 1380, 5000mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2161": [
+      {
+        "product_id": "2162",
+        "reason": "Great for battery needs with Dimensity 8200, 5500mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2157",
+        "reason": "Great for battery needs with Dimensity 9200+, 5000mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2132",
+        "reason": "Great for battery needs with Exynos 1480, 5000mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2162": [
+      {
+        "product_id": "2142",
+        "reason": "Great for battery needs with Tensor G2, 4500mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2076",
+        "reason": "Great for battery needs with Snapdragon 7 Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2051",
+        "reason": "Great for battery needs with Tensor G1, 4500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2163": [
+      {
+        "product_id": "2111",
+        "reason": "Great for budget needs with Dimensity 8300 Ultra, 4800mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2051",
+        "reason": "Great for budget needs with Tensor G1, 4500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2132",
+        "reason": "Great for budget needs with Exynos 1480, 5000mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2164": [
+      {
+        "product_id": "2146",
+        "reason": "Great for business needs with Snapdragon 7+ Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2051",
+        "reason": "Great for business needs with Tensor G1, 4500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2025",
+        "reason": "Great for business needs with Exynos 1480, 5000mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2165": [
+      {
+        "product_id": "2132",
+        "reason": "Great for battery needs with Exynos 1480, 5000mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2051",
+        "reason": "Great for battery needs with Tensor G1, 4500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2093",
+        "reason": "Great for battery needs with Snapdragon 7+ Gen 3, 5500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2166": [
+      {
+        "product_id": "2119",
+        "reason": "Great for performance needs with Snapdragon 8 Gen 2, 5100mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2185",
+        "reason": "Great for performance needs with Snapdragon 8 Gen 2, 5100mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2114",
+        "reason": "Great for performance needs with Snapdragon 8 Gen 3, 5000mAh, and a 144Hz display at a competitive price."
+      }
+    ],
+    "2167": [
+      {
+        "product_id": "2014",
+        "reason": "Great for performance needs with Apple A14 Bionic, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2032",
+        "reason": "Great for performance needs with Exynos 1380, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2047",
+        "reason": "Great for performance needs with Tensor G3, 5100mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2168": [
+      {
+        "product_id": "2197",
+        "reason": "Great for business needs with Snapdragon 7s Gen 2, 4800mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2132",
+        "reason": "Great for business needs with Exynos 1480, 5000mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2142",
+        "reason": "Great for business needs with Tensor G2, 4500mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2169": [
+      {
+        "product_id": "2167",
+        "reason": "Great for photography needs with Dimensity 9200+, 5100mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2159",
+        "reason": "Great for photography needs with Snapdragon 8 Gen 2, 5100mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2032",
+        "reason": "Great for photography needs with Exynos 1380, 5000mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2170": [
+      {
+        "product_id": "2019",
+        "reason": "Great for business needs with Exynos 1480, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2173",
+        "reason": "Great for business needs with Dimensity 9200+, 4700mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2032",
+        "reason": "Great for business needs with Exynos 1380, 5000mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2171": [
+      {
+        "product_id": "2132",
+        "reason": "Great for student needs with Exynos 1480, 5000mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2051",
+        "reason": "Great for student needs with Tensor G1, 4500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2146",
+        "reason": "Great for student needs with Snapdragon 7+ Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2172": [
+      {
+        "product_id": "2096",
+        "reason": "Great for business needs with Snapdragon 7 Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2132",
+        "reason": "Great for business needs with Exynos 1480, 5000mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2093",
+        "reason": "Great for business needs with Snapdragon 7+ Gen 3, 5500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2173": [
+      {
+        "product_id": "2142",
+        "reason": "Great for camera needs with Tensor G2, 4500mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2149",
+        "reason": "Great for camera needs with Tensor G2, 4800mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2047",
+        "reason": "Great for camera needs with Tensor G3, 5100mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2174": [
+      {
+        "product_id": "2115",
+        "reason": "Great for performance needs with Snapdragon 8 Gen 3, 4800mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2157",
+        "reason": "Great for performance needs with Dimensity 9200+, 5000mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2185",
+        "reason": "Great for performance needs with Snapdragon 8 Gen 2, 5100mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2175": [
+      {
+        "product_id": "2025",
+        "reason": "Great for business needs with Exynos 1480, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2032",
+        "reason": "Great for business needs with Exynos 1380, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2168",
+        "reason": "Great for business needs with Snapdragon 7s Gen 2, 5500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2176": [
+      {
+        "product_id": "2034",
+        "reason": "Great for photography needs with Snapdragon 8 Gen 3, 5400mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2169",
+        "reason": "Great for photography needs with Snapdragon 8 Gen 3, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2173",
+        "reason": "Great for photography needs with Dimensity 9200+, 4700mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2177": [
+      {
+        "product_id": "2047",
+        "reason": "Great for midrange needs with Tensor G3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2096",
+        "reason": "Great for midrange needs with Snapdragon 7 Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2090",
+        "reason": "Great for midrange needs with Snapdragon 7+ Gen 3, 5000mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2178": [
+      {
+        "product_id": "2132",
+        "reason": "Great for camera needs with Exynos 1480, 5000mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2025",
+        "reason": "Great for camera needs with Exynos 1480, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2168",
+        "reason": "Great for camera needs with Snapdragon 7s Gen 2, 5500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2179": [
+      {
+        "product_id": "2080",
+        "reason": "Great for student needs with Dimensity 8200, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2111",
+        "reason": "Great for student needs with Dimensity 8300 Ultra, 4800mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2164",
+        "reason": "Great for student needs with Exynos 1480, 5500mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2180": [
+      {
+        "product_id": "2091",
+        "reason": "Great for battery needs with Tensor G2, 4500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2197",
+        "reason": "Great for battery needs with Snapdragon 7s Gen 2, 4800mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2165",
+        "reason": "Great for battery needs with Dimensity 8200, 5500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2181": [
+      {
+        "product_id": "2076",
+        "reason": "Great for student needs with Snapdragon 7 Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2146",
+        "reason": "Great for student needs with Snapdragon 7+ Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2093",
+        "reason": "Great for student needs with Snapdragon 7+ Gen 3, 5500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2182": [
+      {
+        "product_id": "2014",
+        "reason": "Great for battery needs with Apple A14 Bionic, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2051",
+        "reason": "Great for battery needs with Tensor G1, 4500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2197",
+        "reason": "Great for battery needs with Snapdragon 7s Gen 2, 4800mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2183": [
+      {
+        "product_id": "2114",
+        "reason": "Great for flagship needs with Snapdragon 8 Gen 3, 5000mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2153",
+        "reason": "Great for flagship needs with Snapdragon 8 Gen 3, 4800mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2014",
+        "reason": "Great for flagship needs with Apple A14 Bionic, 5500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2184": [
+      {
+        "product_id": "2096",
+        "reason": "Great for battery needs with Snapdragon 7 Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2080",
+        "reason": "Great for battery needs with Dimensity 8200, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2162",
+        "reason": "Great for battery needs with Dimensity 8200, 5500mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2185": [
+      {
+        "product_id": "2167",
+        "reason": "Great for premium needs with Dimensity 9200+, 5100mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2169",
+        "reason": "Great for premium needs with Snapdragon 8 Gen 3, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2115",
+        "reason": "Great for premium needs with Snapdragon 8 Gen 3, 4800mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2186": [
+      {
+        "product_id": "2025",
+        "reason": "Great for camera needs with Exynos 1480, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2168",
+        "reason": "Great for camera needs with Snapdragon 7s Gen 2, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2019",
+        "reason": "Great for camera needs with Exynos 1480, 5500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2187": [
+      {
+        "product_id": "2157",
+        "reason": "Great for battery needs with Dimensity 9200+, 5000mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2032",
+        "reason": "Great for battery needs with Exynos 1380, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2047",
+        "reason": "Great for battery needs with Tensor G3, 5100mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2188": [
+      {
+        "product_id": "2173",
+        "reason": "Great for photography needs with Dimensity 9200+, 4700mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2115",
+        "reason": "Great for photography needs with Snapdragon 8 Gen 3, 4800mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2016",
+        "reason": "Great for photography needs with Apple A17 Pro, 5000mAh, and a 144Hz display at a competitive price."
+      }
+    ],
+    "2189": [
+      {
+        "product_id": "2165",
+        "reason": "Great for budget needs with Dimensity 8200, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2096",
+        "reason": "Great for budget needs with Snapdragon 7 Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2090",
+        "reason": "Great for budget needs with Snapdragon 7+ Gen 3, 5000mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2190": [
+      {
+        "product_id": "2032",
+        "reason": "Great for midrange needs with Exynos 1380, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2168",
+        "reason": "Great for midrange needs with Snapdragon 7s Gen 2, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2025",
+        "reason": "Great for midrange needs with Exynos 1480, 5000mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2191": [
+      {
+        "product_id": "2132",
+        "reason": "Great for midrange needs with Exynos 1480, 5000mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2042",
+        "reason": "Great for midrange needs with Tensor G3, 5400mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2142",
+        "reason": "Great for midrange needs with Tensor G2, 4500mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2192": [
+      {
+        "product_id": "2042",
+        "reason": "Great for business needs with Tensor G3, 5400mAh, and a 144Hz display at a competitive price."
+      },
+      {
+        "product_id": "2173",
+        "reason": "Great for business needs with Dimensity 9200+, 4700mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2096",
+        "reason": "Great for business needs with Snapdragon 7 Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2193": [
+      {
+        "product_id": "2075",
+        "reason": "Great for budget needs with Exynos 1480, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2142",
+        "reason": "Great for budget needs with Tensor G2, 4500mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2165",
+        "reason": "Great for budget needs with Dimensity 8200, 5500mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2194": [
+      {
+        "product_id": "2197",
+        "reason": "Great for student needs with Snapdragon 7s Gen 2, 4800mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2091",
+        "reason": "Great for student needs with Tensor G2, 4500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2132",
+        "reason": "Great for student needs with Exynos 1480, 5000mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2195": [
+      {
+        "product_id": "2047",
+        "reason": "Great for battery needs with Tensor G3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2014",
+        "reason": "Great for battery needs with Apple A14 Bionic, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2146",
+        "reason": "Great for battery needs with Snapdragon 7+ Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2196": [
+      {
+        "product_id": "2149",
+        "reason": "Great for battery needs with Tensor G2, 4800mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2132",
+        "reason": "Great for battery needs with Exynos 1480, 5000mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2162",
+        "reason": "Great for battery needs with Dimensity 8200, 5500mAh, and a 90Hz display at a competitive price."
+      }
+    ],
+    "2197": [
+      {
+        "product_id": "2025",
+        "reason": "Great for battery needs with Exynos 1480, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2047",
+        "reason": "Great for battery needs with Tensor G3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2173",
+        "reason": "Great for battery needs with Dimensity 9200+, 4700mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2198": [
+      {
+        "product_id": "2047",
+        "reason": "Great for camera needs with Tensor G3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2096",
+        "reason": "Great for camera needs with Snapdragon 7 Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2042",
+        "reason": "Great for camera needs with Tensor G3, 5400mAh, and a 144Hz display at a competitive price."
+      }
+    ],
+    "2199": [
+      {
+        "product_id": "2163",
+        "reason": "Great for budget needs with Dimensity 8200, 5500mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2096",
+        "reason": "Great for budget needs with Snapdragon 7 Gen 3, 5100mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2111",
+        "reason": "Great for budget needs with Dimensity 8300 Ultra, 4800mAh, and a 120Hz display at a competitive price."
+      }
+    ],
+    "2200": [
+      {
+        "product_id": "2197",
+        "reason": "Great for student needs with Snapdragon 7s Gen 2, 4800mAh, and a 90Hz display at a competitive price."
+      },
+      {
+        "product_id": "2075",
+        "reason": "Great for student needs with Exynos 1480, 5000mAh, and a 120Hz display at a competitive price."
+      },
+      {
+        "product_id": "2165",
+        "reason": "Great for student needs with Dimensity 8200, 5500mAh, and a 120Hz display at a competitive price."
+      }
+    ]
+  }
+}

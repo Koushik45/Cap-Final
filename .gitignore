@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Runtime data
+logs/*.db
+chroma_db/
+
+# Env
+.env
+
+# Streamlit
+.streamlit/

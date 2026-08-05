@@ -1,0 +1,77 @@
+[
+  {
+    "faq_id": "F001",
+    "question": "What warranty is included with smartphones?",
+    "answer": "All smartphones include a standard manufacturer warranty. Most devices have 1 year coverage; selected premium models include 2 years. Warranty covers hardware defects under normal usage."
+  },
+  {
+    "faq_id": "F002",
+    "question": "What is the return window for smartphones?",
+    "answer": "You can request a return within 7 days of delivery for eligible devices. The phone must be in original condition with accessories and packaging."
+  },
+  {
+    "faq_id": "F003",
+    "question": "Can I exchange my phone if I change my mind?",
+    "answer": "Exchange is available within 7 days if stock is available and the device is undamaged. Price difference is adjusted at checkout."
+  },
+  {
+    "faq_id": "F004",
+    "question": "How long does delivery take?",
+    "answer": "Metro cities are typically delivered in 1-2 business days, while non-metro and remote regions may take 3-6 business days."
+  },
+  {
+    "faq_id": "F005",
+    "question": "Do you provide EMI options?",
+    "answer": "Yes. EMI is available on major credit cards, select debit cards, and supported UPI-based monthly payment providers."
+  },
+  {
+    "faq_id": "F006",
+    "question": "Are charger and case included in the box?",
+    "answer": "In-box accessories vary by model. Most phones include a cable; selected brands include a charging adapter and protective case."
+  },
+  {
+    "faq_id": "F007",
+    "question": "How do I get my device repaired?",
+    "answer": "You can book service through brand-authorized centers. Pickup support is available in select cities for in-warranty devices."
+  },
+  {
+    "faq_id": "F008",
+    "question": "How long are software updates provided?",
+    "answer": "Update policy depends on brand and model tier. Flagship models usually receive longer Android or iOS version and security support."
+  },
+  {
+    "faq_id": "F009",
+    "question": "Is accidental damage covered under warranty?",
+    "answer": "Standard warranty does not cover accidental damage. Optional protection plans may include screen breakage and liquid damage."
+  },
+  {
+    "faq_id": "F010",
+    "question": "Are phones covered for water damage?",
+    "answer": "IP ratings indicate resistance levels, not guaranteed waterproofing. Water damage is generally excluded unless covered by protection plans."
+  },
+  {
+    "faq_id": "F011",
+    "question": "What documents are needed for warranty claims?",
+    "answer": "Keep your digital invoice and IMEI details ready. Authorized service centers verify purchase date and serial number before processing."
+  },
+  {
+    "faq_id": "F012",
+    "question": "Can I schedule delivery for a specific date?",
+    "answer": "Scheduled delivery is available for selected PIN codes and products during checkout."
+  },
+  {
+    "faq_id": "F013",
+    "question": "Can I pre-close EMI without penalty?",
+    "answer": "Pre-closure policies depend on issuing bank or finance partner. Most plans allow closure with minimal processing charges."
+  },
+  {
+    "faq_id": "F014",
+    "question": "Will data be erased during repairs?",
+    "answer": "Some repairs require software reinstallation. Always back up data before handing over your device."
+  },
+  {
+    "faq_id": "F015",
+    "question": "Do you sell original accessories separately?",
+    "answer": "Yes, original chargers, cables, screen protectors, and cases are available for most listed smartphone models."
+  }
+]

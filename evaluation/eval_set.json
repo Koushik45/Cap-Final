@@ -1,0 +1,26 @@
+[
+  {
+    "id": "E001",
+    "type": "qa",
+    "input": "Which serum is best for brightening and what should I pair it with?",
+    "expected_contains": ["GlowSkin Vitamin C Serum", "HydraSoft Moisturizer SPF30"]
+  },
+  {
+    "id": "E002",
+    "type": "qa",
+    "input": "Do you provide warranty on electronics?",
+    "expected_contains": ["1-year manufacturer warranty"]
+  },
+  {
+    "id": "E003",
+    "type": "compare",
+    "input": ["1001", "1002"],
+    "expected_contains": ["price", "features", "rating"]
+  },
+  {
+    "id": "E004",
+    "type": "recommend",
+    "input": "1007",
+    "expected_contains": ["1013", "1020"]
+  }
+]

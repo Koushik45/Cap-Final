@@ -1,0 +1,14 @@
+version: "3.9"
+
+services:
+  retail-assistant:
+    build: .
+    container_name: retail-assistant
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"
+      - "8501:8501"
+    volumes:
+      - ./logs:/app/logs
+      - ./chroma_db:/app/chroma_db
